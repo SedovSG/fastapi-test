@@ -22,7 +22,7 @@ document.getElementById("search-form").addEventListener("submit", async (e) => {
       const el = document.createElement("div");
       el.className = "result-item";
       el.innerHTML = `
-        <h3><a href="${item.url}" target="_blank">${item.title}</a></h3>
+        <h3><a href="${item.url}" target="_blank">${Date(item.date)} - ${item.title}</a></h3>
         <p>${item.snippet}...</p>
       `;
       resultsDiv.appendChild(el);
